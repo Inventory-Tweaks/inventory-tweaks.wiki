@@ -4,7 +4,7 @@ This repository doesn't include any third party code, so in order to compile the
 
  * Minecraft's `minecraft.jar` (version *Beta 1.7.2 or 1.7.3*)
  * [ModLoader][4]
- * [MCP 4.2](http://mcp.ocean-labs.de/index.php/MCP_Releases)
+ * [Minecraft Coder Pack 4.2](http://mcp.ocean-labs.de/index.php/MCP_Releases)
 
 # Compiling the mod
 
