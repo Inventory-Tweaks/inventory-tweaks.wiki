@@ -25,11 +25,11 @@ I'll soon make an Ant task to do the install more easily.
 # Developing
 
  * You can enable verbose logging by adding a "DEBUG" rule in *InvTweaksConfig.txt*.
- * The sorting algorithm is probably not very easy to understand, but if you're interested in having some documentation about how it works, please contact me, and I'll write something on this repository's wiki. Meanwhile, there is already a few comments to help.
+ * The sorting algorithm is probably not very easy to understand, but if you're interested in having some documentation about how it works, please contact me, and I'll write something on this wiki. Meanwhile, there is already a few comments to help.
 
 # Contribute
 
-You're welcome to fork this repository ; do whatever you want with it as long as you respect the license requirements and the [Minecraft's terms][6]. If you're looking for how to help, why not check the issue list?
+You're welcome to fork this repository ; feel free to do whatever you want as long as you respect the license requirements and the [Minecraft's terms][6]. If you're looking for how to help, why not check the issue list?
 
 [1]: http://www.minecraft.net/
 [2]: http://mojang.com/
