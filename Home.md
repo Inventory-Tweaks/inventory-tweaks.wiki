@@ -2,15 +2,17 @@
 
 This repository doesn't include any third party code, so in order to compile the current version of this mod, the following is needed:
 
- * Minecraft's `minecraft.jar` (version *Beta 1.7.2*)
+ * Minecraft's `minecraft.jar` (version *Beta 1.7.2 or 1.7.3*)
  * [ModLoader][4]
- * Depending on the `InventoryTweaksObf.java` file used, [MCP 4.2](http://mcp.ocean-labs.de/index.php/MCP_Releases)
+ * [MCP 4.2](http://mcp.ocean-labs.de/index.php/MCP_Releases)
 
 # Compiling the mod
 
-I set up two versions of a class named InventoryTweaksObf`, that I switch when I use MCP and when I don't. This is made so that updates are easier and faster when a new version of Minecraft comes out.
+I set up two versions of a class named `InventoryTweaksObf`: I switch between them when I use MCP and when I don't. This is made so that updates are easier and faster when a new version of Minecraft comes out.
 
-## [Currently] With MCP
+     Currently, the mod uses MCP 4.2, so only the "With MCP" section is relevant.
+
+## With MCP
 
 Clone the repository to  the `src/minecraft/net/minecraft/` folder of MCP, it should then be ready for compilation. You will also have to copy `DefaultConfig.text` and `DefaultTree.txt` (found in `src/`) to the `bin/minecraft/net/minecraft/src` folder, or else the mod will fail to generate the configuration files.
 
