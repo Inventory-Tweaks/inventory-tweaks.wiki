@@ -2,9 +2,9 @@
 
 This repository doesn't include any third party code, so in order to compile the current version of this mod, the following is needed:
 
- * Minecraft's `minecraft.jar` (version *Beta 1.7.2 or 1.7.3*)
+ * Minecraft's `minecraft.jar` (version *Beta 1.7_01, 1.7.2 or 1.7.3*)
  * [ModLoader][4]
- * [Minecraft Coder Pack 4.2](http://mcp.ocean-labs.de/index.php/MCP_Releases)
+ * [Minecraft Coder Pack](http://mcp.ocean-labs.de/index.php/MCP_Releases)  (version *4.2 or 4.3*)
 
 # Compiling the mod
 
@@ -14,13 +14,11 @@ I set up two versions of a class named `InventoryTweaksObf`: I switch between th
 
 ## With MCP
 
-Clone the repository to  the `src/minecraft/net/minecraft/` folder of MCP, it should then be ready for compilation. You will also have to copy `DefaultConfig.text` and `DefaultTree.txt` (found in `src/`) to the `bin/minecraft/net/minecraft/src` folder, or else the mod will fail to generate the configuration files.
+Clone the repository to  the `src` folder of MCP, it should then be ready for compilation. You will also have to copy `DefaultConfig.dat` and `DefaultTree.dat` (found in `src/minecraft/net/invtweaks`) to the `bin/minecraft/net/invtweaks` folder, or else the mod will fail to generate the configuration files.
 
 ## Without MCP
 
-After building the sources, you can either move them directly to the `minecraft.jar` file, or ZIP them the same way the mod is packaged, then put the archive in the `mods` folder. Don't forget to copy `DefaultConfig.text` and `DefaultTree.txt` (found in `src/`) with the files, or else the mod will fail to generate the configuration files.
-
-I'll soon make an Ant task to do the install more easily.
+After building the sources however you want, you can either move them directly to the `minecraft.jar` file, or ZIP them the same way the mod is packaged, then put the archive in the `mods` folder. Don't forget to copy `DefaultConfig.dat` and `DefaultTree.dat` (found in `src/minecraft/net/invtweaks`) with the files, or else the mod will fail to generate the configuration files.
 
 # Developing
 
