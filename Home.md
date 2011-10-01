@@ -10,6 +10,8 @@ This repository doesn't include any third party code, so in order to compile the
  * [ModLoader](http://www.minecraftforum.net/topic/75440-v181-risugamis-mods-everything-updated/)
  * [Maven](http://maven.apache.org/download.html#Maven_2.2.1) & [Ant](http://ant.apache.org/bindownload.cgi) _(recommended)_
 
+Indeed [I'm not using the Minecraft Coder Pack](Why U No Use MCP?).
+
 ## Compiling the mod
 
 ### With Maven & Ant
