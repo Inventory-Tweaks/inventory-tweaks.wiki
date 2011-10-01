@@ -14,7 +14,7 @@ This repository doesn't include any third party code, so in order to compile the
 
 ### With Maven & Ant
 
-Clone the repository anywhere, then run `mvn clean install`. The Ant script will build the Jar and deploy it to your Minecraft folder (the latest part currently works on Windows only).
+Clone the repository anywhere, then run `mvn clean install`. The Ant script will build the Jar and deploy it to your Minecraft folder (...only if you're on Windows, feel free to improve the script).
 
 ### Manually
 
