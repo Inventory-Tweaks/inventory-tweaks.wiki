@@ -1,29 +1,27 @@
+_In you have any question or suggestion regarding development, feel free to [leave me a message](https://github.com/inbox/new/Jimeowan)._
+
 # Dependencies
 
 This repository doesn't include any third party code, so in order to compile the current version of this mod, the following is needed:
 
- * Minecraft's `minecraft.jar` (version *Beta 1.7_01, 1.7.2 or 1.7.3*)
+ * Minecraft *Beta 1.8.1*
  * [ModLoader][4]
- * [Minecraft Coder Pack](http://mcp.ocean-labs.de/index.php/MCP_Releases)  (version *4.2 or 4.3*)
+ * [Maven](http://maven.apache.org/download.html#Maven_2.2.1) & [Ant](http://ant.apache.org/bindownload.cgi) _(recommended)_
 
 # Compiling the mod
 
-I set up two versions of a class named `InventoryTweaksObf`: I switch between them when I use MCP and when I don't. This is made so that updates are easier and faster when a new version of Minecraft comes out.
+## With Maven & Ant
 
-     Currently, the mod uses MCP 4.2, so only the "With MCP" section is relevant.
+Clone the repository anywhere, then run `mvn clean install`. The Ant script will build the Jar and deploy it to your Minecraft folder (the latest part currently works on Windows only).
 
-## With MCP
+## Manually
 
-Clone the repository to  the `src` folder of MCP, it should then be ready for compilation. You will also have to copy `DefaultConfig.dat` and `DefaultTree.dat` (found in `src/minecraft/net/invtweaks`) to the `bin/minecraft/net/invtweaks` folder, or else the mod will fail to generate the configuration files.
-
-## Without MCP
-
-After building the sources however you want, you can either move them directly to the `minecraft.jar` file, or ZIP them the same way the mod is packaged, then put the archive in the `mods` folder. Don't forget to copy `DefaultConfig.dat` and `DefaultTree.dat` (found in `src/minecraft/net/invtweaks`) with the files, or else the mod will fail to generate the configuration files.
+Clone the repository anywhere, then build the sources using the tool of your choice. You'll have then to manually package the files as a Jar or Zip and deploy the archive to your Minecraft `mods` folder.
 
 # Developing
 
  * You can enable verbose logging by adding a "DEBUG" rule in *InvTweaksConfig.txt*.
- * The sorting algorithm is probably not very easy to understand, but if you're interested in having some documentation about how it works, please contact me, and I'll write something on this wiki. Meanwhile, there is already a few comments to help.
+ * The algorithms are probably not very easy to understand, but if you're interested in having some documentation about how it works, please contact me, and I'll write something on this wiki. Meanwhile, there are a few comments to help.
 
 # Contribute
 
