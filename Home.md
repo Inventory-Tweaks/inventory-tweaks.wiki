@@ -6,8 +6,7 @@ _In you have any question or suggestion regarding development, feel free to [lea
 
 This repository doesn't include any third party code, so in order to compile the mod, the following is needed:
 
- * Minecraft *Beta 1.8.1*
- * [ModLoader](http://www.minecraftforum.net/topic/75440-v181-risugamis-mods-everything-updated/)
+ * Minecraft *Beta 1.8.1* with [ModLoader](http://www.minecraftforum.net/topic/75440-v181-risugamis-mods-everything-updated/) installed
  * [Maven](http://maven.apache.org/download.html#Maven_2.2.1) & [Ant](http://ant.apache.org/bindownload.cgi) _(recommended)_
 
 Indeed [I'm not using the Minecraft Coder Pack](wiki/Y U No Use MCP).
