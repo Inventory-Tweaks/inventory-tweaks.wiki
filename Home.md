@@ -5,13 +5,13 @@ _In you have any question or suggestion regarding development, feel free to [lea
 ## Dependencies
 
  * Minecraft *Beta 1.8.1* with [ModLoader](http://www.minecraftforum.net/topic/75440-v181-risugamis-mods-everything-updated/) installed
- * [Maven](http://maven.apache.org/download.html#Maven_2.2.1) & [Ant](http://ant.apache.org/bindownload.cgi) _(recommended)_
+ * [Maven](http://maven.apache.org/download.html#Maven_2.2.1) _(recommended)_
 
 Indeed [I'm not using the Minecraft Coder Pack](wiki/Y U No Use MCP).
 
 ## Building the mod
 
-* **With Maven & Ant**: run `mvn clean install`. The Ant script will build the Jar and deploy it to your Minecraft folder (...only if you're on Windows, feel free to improve the script).
+* **With Maven**: run `mvn clean install`. The Jar will be built and deployed to your Minecraft folder.
 * **Manually**: build the sources using the tool of your choice, just make sure to have all of Minecraft's Jars on your classpath. You'll have then to manually package the files as a Jar or Zip and deploy the archive to your Minecraft `mods` folder. Unzip a built version of the mod if you're not sure how the files are supposed to be packaged.
 
 ## Developing
