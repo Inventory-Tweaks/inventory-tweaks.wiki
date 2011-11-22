@@ -12,7 +12,7 @@
     * Documentation
     * Download link
     * Known problems
-7. ***Update [forum thread](http://www.minecraftforum.net/topic/323444-100spsmp-inventory-tweaks-133-nov-21-recruiting/)**
+7. **Update [forum thread](http://www.minecraftforum.net/topic/323444-100spsmp-inventory-tweaks-133-nov-21-recruiting/)**
     * Announcement (OP + new post)
     * Documentation
     * Download link
