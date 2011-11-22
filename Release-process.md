@@ -1,7 +1,7 @@
 # Release process
 
 1. Update the mod files
-    * InvTweaksConst.MOD_VERSION & build.xml constants
+    * InvTweaksConst.MOD_VERSION, pom.xml & build.xml constants
     * Changelog
     * Readmes
 2. Run `mvn clean install`
