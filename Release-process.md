@@ -21,6 +21,6 @@
 7. **Update Minecraft wiki**
     * [Mods](http://www.minecraftwiki.net/wiki/Mods)
     * [Mods/Inventory Tweaks](http://www.minecraftwiki.net/wiki/Mods/Inventory_Tweaks)
-8. **If relevant, update/contact**
-    * Yogbox
-    * [Minecraft.fr thread](http://minecraft.fr/forum/index.php?threads/1-8-1-sp-smp-inventory-tweaks.14906/)
+8. **If relevant:**
+    * Contact Yogbox team
+    * Update [Minecraft.fr thread](http://minecraft.fr/forum/index.php?threads/1-8-1-sp-smp-inventory-tweaks.14906/)
