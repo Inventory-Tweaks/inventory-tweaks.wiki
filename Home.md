@@ -12,7 +12,7 @@ Indeed [I'm not using the Minecraft Coder Pack](wiki/Y U No Use MCP).
 ## Building the mod
 
 * **With Maven**: run `mvn clean install`. The Zip will be packaged automatically and deployed to your Minecraft folder.
-* **Manually**: build the sources using the tool of your choice, just make sure to have all of Minecraft's Jars on your classpath. You'll have then to manually package the files as a Zip and deploy the archive to your Minecraft `mods` folder. If you're not sure how the files are supposed to be packaged, just [download the mod](http://wan.ka.free.fr/?invtweaks) and open it.
+* **Manually**: build the sources using the tool of your choice, just make sure to have all of Minecraft's Jars set as libraries. You'll have then to manually package the files as a Zip and deploy the archive to your Minecraft `mods` folder. If you're not sure how the files are supposed to be packaged, just [download the mod](http://wan.ka.free.fr/?invtweaks) and open it.
 
 ## Developing
 
