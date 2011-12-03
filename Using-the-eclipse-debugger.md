@@ -5,11 +5,11 @@ This works for any modding project that is not based on the Minecraft Coder Pack
 ## Step 1: Launching Minecraft in debug mode
 
 * Get the .jar launcher from minecraft.net
-* In the same directory as your launcher, create this file (as `run.bat`or `run.sh` according to your OS)
+* In the same directory as your launcher, create a file (as `run.bat`or `run.sh` according to your OS) and set its contents to:
 
-<pre>
+<code>
 javaw -Xmx1024m -Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=8000 -Dsun.java2d.noddraw=true -Dsun.java2d.d3d=false -Dsun.java2d.opengl=false -Dsun.java2d.pmoffscreen=false -classpath minecraft.jar  net.minecraft.LauncherFrame
-</pre>
+</code>
 
 * Launch the script
 
