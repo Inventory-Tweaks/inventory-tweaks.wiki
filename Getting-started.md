@@ -7,7 +7,7 @@ _In you have any question or suggestion regarding development, feel free to [lea
  * Minecraft *1.0.0* with [ModLoader](http://www.minecraftforum.net/topic/75440-) installed
  * [Maven](http://maven.apache.org/download.html#Maven_2.2.1) _(recommended)_
 
-Indeed [I'm not using the Minecraft Coder Pack](wiki/Y U No Use MCP).
+Indeed [I'm not using the Minecraft Coder Pack](Y-U-No-Use-MCP).
 
 ## Configuring Eclipse
 
