@@ -6,7 +6,7 @@ This works for any modding project that isn't developed with the Minecraft Coder
 
 ### The easy way
 
-If you can build InvTweaks with `mvn clean install`, do it once, then run Minecraft using the `launcher/run.bat` or `launcher/run.sh`.
+If you can build InvTweaks with `mvn clean install`, do it once, then run Minecraft using the `launcher/run.bat` or `launcher/run.sh`. You can also link the script to Eclipse using "Run > External Tools > External Tools Configuration... > Program".
 
 ### Manually
 
