@@ -1,8 +1,14 @@
 # Using the Eclipse debugger
 
-This works for any modding project that is not based on the Minecraft Coder Pack.
+This works for any modding project that isn't developed with the Minecraft Coder Pack.
 
 ## Step 1: Launching Minecraft in debug mode
+
+### The easy way
+
+If you can build InvTweaks with `mvn clean install`, do it once, then run Minecraft using the `launcher/run.bat` or `launcher/run.sh`.
+
+### Manually
 
 * Get the .jar launcher from minecraft.net
 * In the same directory as your launcher, create a file (as `run.bat`or `run.sh` according to your OS) and set its contents to:
