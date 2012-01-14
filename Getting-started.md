@@ -4,7 +4,7 @@ _In you have any question or suggestion regarding development, feel free to [lea
 
 ## Dependencies
 
- * Minecraft *1.0.0* with [ModLoader](http://www.minecraftforum.net/topic/75440-) installed
+ * Minecraft *1.1* with [ModLoader](http://www.minecraftforum.net/topic/75440-) installed
  * [Maven](http://maven.apache.org/download.html#Maven_2.2.1) _(recommended)_
 
 Indeed [I'm not using the Minecraft Coder Pack](Y-U-No-Use-MCP).
