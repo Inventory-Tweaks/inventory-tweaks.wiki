@@ -7,8 +7,7 @@
 2. **Run `mvn clean install`**
 3. **Quick test from a clean Minecraft install**
 4. **Tag version on Github**
-5. **Upload to [MediaFire](http://www.mediafire.com)**
-6. **Update website**
+5. **Upload to and update website**
     * Documentation
     * Download link
     * Known problems
