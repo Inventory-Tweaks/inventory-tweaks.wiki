@@ -12,7 +12,7 @@ Indeed [I'm not using the Minecraft Coder Pack](Y-U-No-Use-MCP).
 ## Configuring Eclipse
 
 * File > Import > Existing Maven Projects
-* Browse to the mods root folder, select it and import it
+* Browse to the mod's root folder, select it and import it
 * Done!
 
 If you can't import Maven projects, either install the "m2e" Eclipse plugin, or download the latest version of Eclipse for Java.
