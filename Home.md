@@ -6,4 +6,4 @@ Welcome! Here you'll find some help to start coding on Inventory Tweaks. It's qu
 
 * [[Getting started]] (explains how to build the mod)
 * [[Using the Eclipse debugger]] (makes modding and debugging much easier!)
-* [[Release process]]
+* [[Release process]] (some notes to myself)
