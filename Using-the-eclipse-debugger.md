@@ -1,6 +1,6 @@
 # Using the Eclipse debugger
 
-This works for any modding project that isn't developed with the Minecraft Coder Pack.
+Note: This works not only for InvTweaks, but also for any modding project that isn't developed with the Minecraft Coder Pack.
 
 ## Step 1: Launching Minecraft in debug mode
 
