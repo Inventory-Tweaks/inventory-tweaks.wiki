@@ -22,6 +22,13 @@ If you can't import Maven projects, either install the "m2e" Eclipse plugin, or 
 * **With Maven**: run `mvn clean install` (either in command line or from Eclipse). The Zip will be packaged automatically and deployed to your Minecraft folder.
 * **Manually**: build the sources using the tool of your choice, just make sure to have all of Minecraft's Jars set as libraries. You'll have then to manually package the files as a Zip and deploy the archive to your Minecraft `mods` folder. If you're not sure how the files are supposed to be packaged, just [download the mod](http://wan.ka.free.fr/?invtweaks) and open it.
 
+### If you get an "ArrayIndexOutOfBoundsException" while building
+
+It seems like Eclipse doesn't like ModLoaderMP or the Forge API or something like that, so if it has troubles compiling the mod, use either of these solutions:
+
+* Replace your minecraft.jar with a fresh version of the Jar that only contains ModLoader
+* *OR* put a fresh version of minecraft.jar with only ModLoader somewhere else, and edit the pom.xml dependencies accordingly ([like that](https://github.com/jcgreen99/inventory-tweaks/commit/2cd8155048d8cd723e9abcb9a2eca3c91fc9d1a0), except you should then avoid to commit this change).
+
 ## You're now ready for modding!
 
 You're welcome to fork this repository ; feel free to do whatever you want as long as you respect the license requirements and the [Minecraft's terms](http://www.minecraft.net/copyright.jsp). If you're looking for how to help, why not check the issue list?
