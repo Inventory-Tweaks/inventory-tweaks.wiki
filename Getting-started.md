@@ -27,7 +27,7 @@ If you can't import Maven projects, either install the "m2e" Eclipse plugin, or 
 It seems like Eclipse doesn't like ModLoaderMP or the Forge API or something like that, so if it has troubles compiling the mod, you should:
 
 1. Create a fresh version of minecraft.jar that only contains ModLoader
-2. Either:
+2. Do one of the following (as you prefer):
    * **(With Maven)** Replace your minecraft.jar with the new one
    * **(With Maven)** Edit the pom.xml dependencies accordingly ([like that](https://github.com/jcgreen99/inventory-tweaks/commit/2cd8155048d8cd723e9abcb9a2eca3c91fc9d1a0), except you should then avoid to commit this change).
    * **(Without Maven)** Use the new minecraft.jar as a library instead of the old one.
