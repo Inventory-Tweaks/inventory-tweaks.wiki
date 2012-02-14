@@ -24,7 +24,7 @@ If you can't import Maven projects, either install the "m2e" Eclipse plugin, or 
 
 ### If you get an "ArrayIndexOutOfBoundsException" while building
 
-It seems like Eclipse doesn't like ModLoaderMP or the Forge API or something like that, so if it has troubles compiling the mod, use either of these solutions:
+It seems like Eclipse doesn't like ModLoaderMP or the Forge API or something like that, so if it has troubles compiling the mod, use either of these solutions (if you're using Maven):
 
 * Replace your minecraft.jar with a fresh version of the Jar that only contains ModLoader
 * *OR* put a fresh version of minecraft.jar with only ModLoader somewhere else, and edit the pom.xml dependencies accordingly ([like that](https://github.com/jcgreen99/inventory-tweaks/commit/2cd8155048d8cd723e9abcb9a2eca3c91fc9d1a0), except you should then avoid to commit this change).
