@@ -4,7 +4,7 @@ _In you have any question or suggestion regarding development, feel free to [lea
 
 ## Dependencies
 
- * Minecraft with [ModLoader](http://www.minecraftforum.net/topic/75440-) installed (If you run in to build errors, make sure you have a clean jar with just ModLoader installed)
+ * Minecraft ([which version?](https://github.com/mkalam-alami/inventory-tweaks/blob/master/README.md)) with [ModLoader](http://www.minecraftforum.net/topic/75440-) installed (If you run in to build errors, make sure you have a clean jar with just ModLoader installed)
  * [Maven](http://maven.apache.org/download.html#Maven_2.2.1) _(recommended)_
 
 Indeed [I'm not using the Minecraft Coder Pack](Y-U-No-Use-MCP).
