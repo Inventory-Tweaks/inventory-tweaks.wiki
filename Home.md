@@ -2,7 +2,7 @@
 
 <img src="http://modding.kalam-alami.net/site/img/invtweaks.png" />
 
-Welcome! Here you'll find some help to start coding on Inventory Tweaks.
+Welcome! Here you'll find some help to start coding on Inventory Tweaks. If you would like to help but don't know what to do, you can take a look at the [issues](https://github.com/mkalam-alami/inventory-tweaks/issues) or just ask on the mailing-list.
 
 ### Getting started
 
@@ -18,4 +18,4 @@ If you need help or have any question, join the mailing-list!
 
 ### Other
 
-* [[Release process]] (some notes to myself)
+* [[Release process]]
