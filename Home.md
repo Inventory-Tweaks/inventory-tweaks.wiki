@@ -9,6 +9,10 @@ Welcome! Here you'll find some help to start coding on Inventory Tweaks. If you 
 * [[Getting started]] (explains how to build the mod)
 * [[Using the Eclipse debugger]] (makes modding and debugging much easier!)
 
+### Developer documentation
+
+![](https://github.com/mkalam-alami/inventory-tweaks/wiki/img/todo.png)
+
 ### Mailing-list
 
 If you need help or have any question, join the mailing-list!
