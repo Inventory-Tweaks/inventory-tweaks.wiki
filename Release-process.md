@@ -10,6 +10,7 @@
 0. **Update the documentation**
     * User doc
     * Download link (`docs/download.txt`)
+    * Make Read the docs build the documentation for the previous version
 0. **Update the repository**
     * Commit all changes
     * Tag the version
