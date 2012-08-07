@@ -10,17 +10,17 @@ Welcome! Here you'll find some help to start coding on Inventory Tweaks. If you 
 * [[Using the Eclipse debugger]] (makes modding and debugging much easier!)
 * [[Contributing to the docs|https://github.com/mkalam-alami/inventory-tweaks/blob/develop/docs/README.md]] 
 
-### Mod documentation
+### Understanding the code
 
 ![](https://github.com/mkalam-alami/inventory-tweaks/wiki/img/todo.png)
 
-### Mailing-list
+### Community
 
 If you need help or have any question, join the mailing-list!
 
 * [Google Groups page](https://groups.google.com/forum/?hl=fr&fromgroups#!forum/inventory-tweaks)
 * Address: **inventory-tweaks@googlegroups.com** (no registration needed)
 
-### Other
+### Notes to myself
 
 * [[Release process]]
