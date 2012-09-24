@@ -1,6 +1,6 @@
 # Getting started
 
-_In you have any question or suggestion regarding development, feel free to [leave me a message](https://github.com/inbox/new/mkalam-alami)._
+_If you have any question or suggestion regarding development, feel free to [leave me a message](https://github.com/inbox/new/mkalam-alami)._
 
 ## Dependencies
 
