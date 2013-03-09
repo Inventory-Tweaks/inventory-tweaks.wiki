@@ -11,7 +11,7 @@ _If you have any question or suggestion regarding development, feel free to [lea
 ## Building the mod
 
 * **With Ant**: run `ant dist`. The Zip will be packaged automatically and copied to build/out.
-* **Manually**: Copy the source files into a Forge MCP src, run recompile.bat/sh and reobfuscahe_srg.bat/sh. Copy the output from rebof/ into a zip file along with the extra non-.java files.
+* **Manually**: Copy the source files into a Forge MCP src, run recompile.bat/sh and reobfuscate_srg.bat/sh. Copy the output from rebof/ into a zip file along with the extra non-.java files.
 
 ## You're now ready for modding!
 
