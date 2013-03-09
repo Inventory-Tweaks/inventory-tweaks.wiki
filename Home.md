@@ -17,7 +17,7 @@ Welcome! Here you'll find some help to start coding on Inventory Tweaks. If you 
 
 If you need help or have any question, join the mailing-list!
 
-* [Google Groups page](https://groups.google.com/forum/?hl=fr&fromgroups#!forum/inventory-tweaks)
+* [Google Groups page](https://groups.google.com/forum/?fromgroups#!forum/inventory-tweaks)
 * Address: **inventory-tweaks@googlegroups.com** (no registration needed)
 
 ### Notes to myself
