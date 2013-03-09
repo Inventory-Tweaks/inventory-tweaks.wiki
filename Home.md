@@ -8,7 +8,6 @@ Welcome! Here you'll find some help to start coding on Inventory Tweaks. If you 
 
 * [[Getting started]] (explains how to build the mod)
 * [[Using the Eclipse debugger]] (makes modding and debugging much easier!)
-* [[Contributing to the docs|https://github.com/mkalam-alami/inventory-tweaks/blob/develop/docs/README.md]] 
 
 ### Understanding the code
 
