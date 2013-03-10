@@ -4,9 +4,9 @@
     * Mod version (`InvTweaksConst.MOD_VERSION`, `mcmod.info`, `build.properties` & `docs/conf.py`)
     * Tree version, if the tree changed significantly (`DefaultTree.dat` & `InvTweaksConst.TREE_VERSION`)
     * Changelog (`docs/changelog.txt`)
-0. **Run `mvn clean install`**
+0. **Run `ant dist`**
 0. **Quick test from a clean Minecraft install**
-0. **Upload the zip on FTP & Dropbox + create the Adf.ly link**
+0. **Upload the jar on mediafire**
 0. **Update the documentation**
     * User doc
     * Download link (`docs/download.txt`)
