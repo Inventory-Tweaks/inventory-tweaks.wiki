@@ -1,7 +1,7 @@
 # Release process
 
 0. **Update the mod files**
-    * Mod version (`InvTweaksConst.MOD_VERSION`, `pom.xml` & `docs/conf.py`)
+    * Mod version (`InvTweaksConst.MOD_VERSION`, `build.properties` & `docs/conf.py`)
     * Tree version, if the tree changed significantly (`DefaultTree.dat` & `InvTweaksConst.TREE_VERSION`)
     * Changelog (`docs/changelog.txt`)
 0. **Run `mvn clean install`**
