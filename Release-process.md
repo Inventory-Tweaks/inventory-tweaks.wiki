@@ -14,7 +14,7 @@
 0. **Update the repository**
     * Commit all changes
     * Tag the version
-    * Set the `master` branch to the `develop` head
+    * Set the `release` branch to the `develop` head
     * Push
 0. **Update [forum thread](http://www.minecraftforum.net/topic/323444-)**
     * Announcement (OP + new post)
