@@ -11,7 +11,7 @@ Welcome! Here you'll find some help to start coding on Inventory Tweaks. If you 
 
 ### Understanding the code
 
-![](https://github.com/mkalam-alami/inventory-tweaks/wiki/img/todo.png)
+![](https://github.com/kobata/inventory-tweaks/wiki/img/todo.png)
 
 ### Community
 
