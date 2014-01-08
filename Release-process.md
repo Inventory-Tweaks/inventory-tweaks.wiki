@@ -21,5 +21,5 @@
     * Download link
     * Changelog & known issues
 0. **Update Minecraft wiki**
-    * [Mods](http://minecraft.gamepedia.com/wiki/Mods) [Aesthetic section](http://minecraft.gamepedia.com/Mods/Aesthetic)
+    * [Mods](http://minecraft.gamepedia.com/wiki/Mods) | [Aesthetic section](http://minecraft.gamepedia.com/Mods/Aesthetic)
     * [Mods/Inventory Tweaks](http://minecraft.gamepedia.com/wiki/Mods/Inventory_Tweaks)
