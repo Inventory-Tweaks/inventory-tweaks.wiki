@@ -10,7 +10,10 @@ _If you have any question or suggestion regarding development, feel free to [lea
 
 ## Building the mod
 
-* **With Gradle**: run `gradle build`. The jars will be packaged automatically and copied to build/libs.
+* **Command-line**: run `gradle build`. The jars will be packaged automatically and copied to build/libs.
+* **Eclipse:**: Run `gradle eclipse` and import the generated project into your workspace.
+* **IntelliJ IDEA 12**: Run `gradle idea` and open the generated project.
+* **IntelliJ IDEA 13**: Import the `build.gradle` file as a project.
 
 ## You're now ready for modding!
 
