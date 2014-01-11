@@ -10,7 +10,7 @@ _If you have any question or suggestion regarding development, feel free to [lea
 
 ## Building the mod
 
-* **With Gradle**: run `gradle build`. The Zip will be packaged automatically and copied to build/out.
+* **With Gradle**: run `gradle build`. The jars will be packaged automatically and copied to build/libs.
 
 ## You're now ready for modding!
 
