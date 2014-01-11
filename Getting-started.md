@@ -5,13 +5,12 @@ _If you have any question or suggestion regarding development, feel free to [lea
 ## Dependencies
 
  * Minecraft ([which version?](https://github.com/Kobata/inventory-tweaks/blob/master/README.md)) with [Minecraft Forge](http://files.minecraftforge.net/) installed
- * [Apache Ant](http://ant.apache.org/bindownload.cgi) _(recommended)_
+ * [Gradle](http://www.gradle.org/downloads)
 
 
 ## Building the mod
 
-* **With Ant**: run `ant dist`. The Zip will be packaged automatically and copied to build/out.
-* **Manually**: Copy the source files into a Forge MCP src, run recompile.bat/sh and reobfuscate_srg.bat/sh. Copy the output from rebof/ into a zip file along with the extra non-.java files.
+* **With Gradle**: run `gradle build`. The Zip will be packaged automatically and copied to build/out.
 
 ## You're now ready for modding!
 
