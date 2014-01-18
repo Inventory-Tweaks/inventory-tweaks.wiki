@@ -16,7 +16,7 @@
     * Tag the version
     * Set the `release` branch to the `develop` head
 0. **Push everything above at once to trigger Jenkins build with correct version number & docs**
-0. **Update [forum thread](http://www.minecraftforum.net/topic/323444-)**
+0. **Update [forum thread](http://www.minecraftforum.net/topic/1720872-)**
     * Announcement (OP + new post)
     * Download link
     * Changelog & known issues
