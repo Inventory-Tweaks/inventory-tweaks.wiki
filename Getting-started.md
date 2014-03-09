@@ -21,5 +21,6 @@ You're welcome to fork this repository ; feel free to do whatever you want as lo
 
 A few more info:
 
+ * Add `-Dfml.coreMods.load=invtweaks.forge.asm.FMLPlugin` to the **VM** options to run in an IDE
  * You can enable verbose logging by adding a "DEBUG" rule in *InvTweaksConfig.txt*.
  * The algorithms are probably not trivial to understand, so if you're interested in having some documentation about how it works, please contact me, and I'll write something on this wiki. Meanwhile, there are a few comments to help.
