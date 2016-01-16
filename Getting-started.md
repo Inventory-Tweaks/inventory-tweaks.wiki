@@ -14,7 +14,7 @@ _If you have any question or suggestion regarding development, feel free to [lea
 
 ## You're now ready for modding!
 
-You're welcome to fork this repository ; feel free to do whatever you want as long as you respect the license requirements and the [Minecraft's terms](http://www.minecraft.net/copyright.jsp). If you're looking for how to help, why not check the issue list?
+You're welcome to fork this repository ; feel free to do whatever you want as long as you respect the license requirements and the [Minecraft's terms](http://www.minecraft.net/copyright.jsp). If you're looking for how to help, why not check the [issue list](https://github.com/Inventory-Tweaks/inventory-tweaks/issues)? Many of the [enhancements](https://github.com/Inventory-Tweaks/inventory-tweaks/labels/enhancement) could benefit from example implementations or other proposals on how they should be implemented.
 
 A few more info:
 
