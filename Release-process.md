@@ -15,7 +15,7 @@
     * Tag the version
     * Set the `release` branch to the `develop` head
 0. **Push everything above at once to trigger build with correct version number & docs**
-0. **Update [forum thread](http://www.minecraftforum.net/topic/1720872-)** and Curseforge file changelog
+0. **Update [forum thread](http://www.minecraftforum.net/topic/1720872-) and Curseforge file changelog**
     * Announcement (OP + new post)
     * Download link
     * Changelog & known issues
