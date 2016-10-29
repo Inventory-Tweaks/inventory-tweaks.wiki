@@ -6,6 +6,8 @@ Note: This works not only for InvTweaks, but also for any modding project that i
 
 ### The easy way
 
+(Help:  Which folder do you run this command in?  I get errors in the root that git clone created.)
+
 If you can build InvTweaks with `mvn clean install`, do it once, then run Minecraft using the `launcher/run.bat` or `launcher/run.sh` script. You can launch the script from Eclipse using "Run > External Tools > External Tools Configuration... > Program".
 
 ### Manually
